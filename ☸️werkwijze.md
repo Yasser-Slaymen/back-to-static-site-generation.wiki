@@ -2,7 +2,7 @@
 Build statics pages (Static Site Generator)
 In order to serve your pages with no server-side language (node or something else), you need to pre-render pages. In this way, you can use any platform for delivering static assets ([surge.sh](http://surge.sh/), Vercel, Netlify, GitHub Pages, Amazon S3 + Amazon CloudFront, etc.).To do that, SvelteKit needs an "adapter" to use during the building process.
 
-npm i -D @sveltejs/adapter-static@next
+* ## npm i -D @sveltejs/adapter-static@next
 
 In svelte.config.js you have to:
 
@@ -16,7 +16,7 @@ import preprocess from "svelte-preprocess";
 import adapter from '@sveltejs/adapter-static';
 
 /** @type {import('@sveltejs/kit').Config} */
-const config = {
+```const config = {
   kit: {
     adapter: adapter({
       // default options are shown
@@ -34,6 +34,7 @@ const config = {
 };
 
 export default config;
+```
 
 Now you have to set some parameters in +layout.js file. If in your project the +layout.js file doesn't exist you have to create it as src/routes/+layout.js. The file has to define:
 
@@ -56,7 +57,7 @@ export const trailingSlash = 'ignore';
 
 Now you can build your static files (in the build directory according with the configuration) with the command:
 
-npm run build
+* ## npm run build
 
 For testing locally your built files, you can use
 
