@@ -3,3 +3,4 @@ Hieronder zie je het verschil van de sites. Befor zie je het resultaat van de SS
 ### Befor
 ![befor](https://github.com/Yasser-Slaymen/back-to-static-site-generation/blob/main/wiki/Befor.png)
 ### After
+![after](https://github.com/Yasser-Slaymen/back-to-static-site-generation/blob/main/wiki/After.png)
