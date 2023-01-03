@@ -1,3 +1,3 @@
-Welcome to the back-to-static-site-generation wiki!
+Tijdens deze sprint, heb ik we love web website die ik in sprint 15 heb gebouwd, een SSG van gemaakt. Hierbij wordt de data die uit Prismic wordt gehaald, statisch gegenereerd. Dit kan een aantal voordelen hebben. De site kan sneller geladen worden en een Static Site Generator automatiseert de taak van het coderen van individuele HTML-pagina's en zorgt ervoor dat die pagina's van tevoren gereed zijn om aan gebruikers te worden aangeboden.
 * ## [☸️ Werkwijze](https://github.com/Yasser-Slaymen/back-to-static-site-generation/wiki/%E2%98%B8%EF%B8%8Fwerkwijze)
 * ## [🎨 resultaat](https://github.com/Yasser-Slaymen/back-to-static-site-generation/wiki/%F0%9F%8E%A8-resultaat)
