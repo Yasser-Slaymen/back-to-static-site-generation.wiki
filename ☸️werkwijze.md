@@ -1,9 +1,9 @@
 # How to start building your static website with Svelte and
 Build statics pages (Static Site Generator)
 In order to serve your pages with no server-side language (node or something else), you need to pre-render pages. In this way, you can use any platform for delivering static assets ([surge.sh](http://surge.sh/), Vercel, Netlify, GitHub Pages, Amazon S3 + Amazon CloudFront, etc.).To do that, SvelteKit needs an "adapter" to use during the building process.
-### npm i -D @sveltejs/adapter-static@next
 
-* ## npm i -D @sveltejs/adapter-static@next
+
+ ``` * ## npm i -D @sveltejs/adapter-static@next ```
 
 In svelte.config.js you have to:
 
